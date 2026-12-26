@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="demo">Démo</string>
+    <string name="demo_try">Essayer la démo</string>
+
+    <string name="demo_leave">Quitter la démo</string>
+    <string name="not_allowed">Accès refusé</string>
+    <string name="not_allowed_hint">Le Bluetooth demande votre accord.</string>
+    <string name="allow">Autoriser</string>
+    <string name="searching">Recherche</string>
+    <string name="pairing_hint">Maintenez lecture une seconde sur l’enceinte.</string>
+    <string name="cancel">Annuler</string>
+    <string name="unreachable">Introuvable</string>
+    <string name="unreachable_hint">Elle est peut-être loin, éteinte, ou prise par deux appareils.</string>
+    <string name="retry">Réessayer</string>
+    <string name="search_another">Autre enceinte</string>
+    <string name="original_firmware">Firmware d’origine</string>
+    <string name="original_firmware_hint">L’application a besoin du nôtre, libre et gratuit.</string>
+    <string name="guide">Voir le guide</string>
+
+    <string name="connecting">Connexion</string>
+    <string name="no_box">Aucune enceinte</string>
+    <string name="connect">Connecter</string>
+    <string name="bluetooth_off">Bluetooth coupé</string>
+    <string name="bluetooth_turn_on">Activer</string>
+    <string name="standby">En veille</string>
+    <string name="turn_on">Allumer</string>
+    <string name="turn_off">Mettre en veille</string>
+
+    <string name="screen">Écran de l’enceinte : %s</string>
+    <string name="next_view">Vue suivante</string>
+    <string name="previous_view">Vue précédente</string>
+    <string name="play">Lecture</string>
+    <string name="next">Suivant</string>
+    <string name="previous">Précédent</string>
+    <string name="volume">Volume</string>
+    <string name="battery">Batterie %d %%</string>
+    <string name="battery_low">Batterie faible</string>
+    <string name="plugged">en charge</string>
+
+    <string name="view_clock">Horloge</string>
+    <string name="view_temperature">Température</string>
+    <string name="view_lamp">Lampe</string>
+    <string name="view_music">Musique</string>
+    <string name="view_forest">Forêt</string>
+    <string name="view_party">Fête</string>
+    <string name="view_rainbow">Arc-en-ciel</string>
+    <string name="view_countdown">Décompte</string>
+    <string name="view_pulse">Pulsation</string>
+    <string name="view_fire">Feu</string>
+    <string name="view_rain">Pluie</string>
+    <string name="view_song">Morceau</string>
+    <string name="view_other">Autre vue</string>
+
+    <string name="settings">Réglages</string>
+    <string name="settings_news">Réglages, une mise à jour est prête</string>
+    <string name="back">Retour</string>
+    <string name="brightness">Luminosité</string>
+    <string name="sound">Son</string>
+    <string name="sound_normal">Normal</string>
+    <string name="sound_bass">Basses</string>
+    <string name="alarm">Réveil</string>
+    <string name="alarm_change">Changer l’heure</string>
+    <string name="ok">OK</string>
+    <string name="sleep_timer">Minuterie</string>
+    <string name="minutes">%d min</string>
+    <string name="never">Non</string>
+    <string name="updates">Mises à jour</string>
+    <string name="updates_daily">Vérifier chaque jour</string>
+    <string name="updates_check">Vérifier</string>
+    <string name="updates_none">À jour</string>
+    <string name="updates_no_answer">Pas de réponse</string>
+    <string name="box">Enceinte</string>
+    <string name="application">Application</string>
+    <string name="before">avant %s</string>
+    <string name="news_firmware">Firmware %s</string>
+    <string name="news_application">Application %s</string>
+    <string name="whats_new">Nouveautés</string>
+    <string name="news_by_usb">Par USB, depuis un ordinateur.</string>
+    <string name="download">Télécharger</string>
+    <string name="color_white">Blanc</string>
+    <string name="color_red">Rouge</string>
+    <string name="color_green">Vert</string>
+    <string name="color_yellow">Jaune</string>
+    <string name="color_blue">Bleu</string>
+    <string name="color_magenta">Rose</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_black">Noir</string>
+
+    <string name="drawing">Dessin</string>
+    <string name="undo">Annuler le dernier trait</string>
+    <string name="clear">Tout effacer</string>
+    <string name="keep">Garder</string>
+    <string name="kept_drawing">Dessin gardé %d</string>
+</resources>

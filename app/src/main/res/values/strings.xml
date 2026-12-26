@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Aurabox</string>
+    <string name="demo">Demo</string>
+    <string name="demo_try">Try the demo</string>
+
+    <string name="demo_leave">Leave the demo</string>
+    <string name="not_allowed">Not allowed</string>
+    <string name="not_allowed_hint">Bluetooth needs your permission.</string>
+    <string name="allow">Allow</string>
+    <string name="searching">Searching</string>
+    <string name="pairing_hint">Hold play for one second on the box.</string>
+    <string name="cancel">Cancel</string>
+    <string name="unreachable">Not found</string>
+    <string name="unreachable_hint">It may be far, off, or busy with two devices.</string>
+    <string name="retry">Try again</string>
+    <string name="search_another">Another box</string>
+    <string name="original_firmware">Original firmware</string>
+    <string name="original_firmware_hint">The application needs ours, free and open.</string>
+    <string name="guide">See the guide</string>
+
+    <string name="connecting">Connecting</string>
+    <string name="no_box">No box</string>
+    <string name="connect">Connect</string>
+    <string name="bluetooth_off">Bluetooth is off</string>
+    <string name="bluetooth_turn_on">Turn on</string>
+    <string name="standby">Standby</string>
+    <string name="turn_on">Turn on</string>
+    <string name="turn_off">Standby</string>
+
+    <string name="screen">Screen of the box: %s</string>
+    <string name="next_view">Next view</string>
+    <string name="previous_view">Previous view</string>
+    <string name="play">Play</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="volume">Volume</string>
+    <string name="battery">Battery %d %%</string>
+    <string name="battery_low">Low battery</string>
+    <string name="plugged">charging</string>
+
+    <string name="view_clock">Clock</string>
+    <string name="view_temperature">Temperature</string>
+    <string name="view_lamp">Lamp</string>
+    <string name="view_music">Music</string>
+    <string name="view_forest">Forest</string>
+    <string name="view_party">Party</string>
+    <string name="view_rainbow">Rainbow</string>
+    <string name="view_countdown">Countdown</string>
+    <string name="view_pulse">Pulse</string>
+    <string name="view_fire">Fire</string>
+    <string name="view_rain">Rain</string>
+    <string name="view_song">Song</string>
+    <string name="view_other">Other view</string>
+
+    <string name="settings">Settings</string>
+    <string name="settings_news">Settings, an update is ready</string>
+    <string name="back">Back</string>
+    <string name="brightness">Brightness</string>
+    <string name="sound">Sound</string>
+    <string name="sound_normal">Normal</string>
+    <string name="sound_bass">Bass</string>
+    <string name="alarm">Alarm</string>
+    <string name="alarm_change">Change the time</string>
+    <string name="ok">OK</string>
+    <string name="sleep_timer">Sleep timer</string>
+    <string name="minutes">%d min</string>
+    <string name="never">Off</string>
+    <string name="updates">Updates</string>
+    <string name="updates_daily">Look every day</string>
+    <string name="updates_check">Look now</string>
+    <string name="updates_none">Up to date</string>
+    <string name="updates_no_answer">No answer for now</string>
+    <string name="box">Box</string>
+    <string name="application">Application</string>
+    <string name="before">before %s</string>
+    <string name="news_firmware">Firmware %s</string>
+    <string name="news_application">Application %s</string>
+    <string name="whats_new">What is new</string>
+    <string name="news_by_usb">By USB, from a computer.</string>
+    <string name="download">Download</string>
+    <string name="author" translatable="false">androne.dev</string>
+    <string name="color_white">White</string>
+    <string name="color_red">Red</string>
+    <string name="color_green">Green</string>
+    <string name="color_yellow">Yellow</string>
+    <string name="color_blue">Blue</string>
+    <string name="color_magenta">Pink</string>
+    <string name="color_cyan">Cyan</string>
+    <string name="color_black">Black</string>
+
+    <string name="drawing">Drawing</string>
+    <string name="undo">Undo</string>
+    <string name="clear">Clear all</string>
+    <string name="keep">Keep</string>
+    <string name="kept_drawing">Kept drawing %d</string>
+</resources>
